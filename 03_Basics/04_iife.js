@@ -11,3 +11,6 @@
     console.log(`DB CONNECTED TWO ${name}`)
 })("Prajwal"); // IIFE Arrow function
 
+ // ( ()=>(console.log("DB Connected")))()
+
+( (name)=>(console.log(`DB Connected ${name}`)))('Prajwal')

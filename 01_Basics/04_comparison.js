@@ -11,7 +11,7 @@
 // // JS automatically converts strings into numbers
 // // But TypeScript doesnt allow to compare different datatypes
 // console.log("2">1);
-// console.log("02"<1);
+// console.log("02">1);
 
 /********** Avoide this type of comparisons ****************/
 // console.log(null>0); //Output=false
@@ -34,6 +34,6 @@ whereas in equality check it treats null as same(null)
 // // Gives all False for undefined
 
 // Strict check(===)
-console.log("2"==2); // Simple(dont check datatype) check gives true
-console.log("2"===2); // Strict (checks datatype) check gives false
+// console.log("2"==2); // Simple(dont check datatype) check gives true
+// console.log("2"===2); // Strict (checks datatype) check gives false
 

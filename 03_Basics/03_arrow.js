@@ -50,5 +50,10 @@
 // const addTwo=(num1,num2)=> num1+num2
 // console.log(addTwo(3,5));
 
-const addTwo=(num1,num2)=> ({username:"Prajwal"}) // Object
-console.log(addTwo(3,5));
+// const addTwo=(num1,num2)=> ({username:"Prajwal"}) // Object
+// console.log(addTwo(3,5));
+
+
+// const addTwo=(num1,num2)=>num1+num2
+// console.log(addTwo(1,2))
+

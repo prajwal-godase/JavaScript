@@ -9,12 +9,12 @@
 // let score1=null
 // let valueInNumber1= Number(score1)
 // console.log(valueInNumber1) // Gives 0
-// console.log(typeof valueInNumber1)
+// console.log(typeof valueInNumbe r1)
 
 // console.log("For undefined:")
 // let score2=undefined
 // let valueInNumber2= Number(score1)
-// console.log(valueInNumber2) // Gives 0
+// console.log(valueInNumber2) // Gives NaN  
 // console.log(typeof valueInNumber2)
 
 // // Converting to number:
@@ -80,7 +80,7 @@
 // //And the numbers after the string are treated as the strings
 // console.log("1"+2+2); 
 // console.log(1+2+"2");
-// console.log(1+1+"2"+2);
+// console.log(1+1+"2"+2+2);
 
 // console.log(true); // gives output true
 // console.log(+true); // (Converting boolean to number) gives output 1
@@ -97,13 +97,14 @@
 // console.log(gameCounter)
 
 // Prefix increment (++a)
-let a=100
-let b=(++a)+50 // First increment and then addition
-console.log(a) // output=101
-console.log(b) // output=151 (i.e. 101+50)
+// let a=100
+// let b=(++a)+50 // First increment and then addition
+// console.log(a) // output=101
+// console.log(b) // output=151 (i.e. 101+50)
 
-// Postfix increment (a++)
-let c=100
-let d=(c++)+50 // First Addition and then increment
-console.log(c) // output=101
-console.log(d) // output=150 (i.e. 100+50)
+// // Postfix increment (a++)
+// let c=100
+// let d=(c++)+50 // First Addition and then increment
+// console.log(c) // output=101
+// console.log(d) // output=150 (i.e. 100+50)
+
